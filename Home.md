@@ -103,10 +103,17 @@ WHERE "age" >= 21;
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-12.png)
 14. To send the results to S3, click **Connect to a destination** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-13.png)
-15. Under Destination select Kinesis Firehose delivery stream, then cLick **Create new** ![](img/AWS-console-kinesis-analystic-14.png)
-16. Enter a name and keep it set to **Direct PUT or other sources**, click **Next** ![](img/AWS-console-kinesis-analystic-15.png)
-17. Leave the default settings, click **Next** ![](img/AWS-console-kinesis-analystic-16.png)
-18. Leave it set to **Amazon S3**, select a **bucket**, and enter a prefix such as <code>analytics/</code> to put the results in a subfolder, click **Next** ![](img/AWS-console-kinesis-analystic-17.png)
-19. Leave the default settings, click **Next** ![](img/AWS-console-kinesis-analystic-18.png)
-20. Leave the default settings, click **Create delivery stream**, once it's created you can close the tab to return and the Kinesis Analytics tab ![](img/AWS-console-kinesis-analystic-19.png)
-21. Select the Firehose delivery stream you just created, click **Save and continue** ![AWS-console-kinesis-analystic-20.png](https://drive.google.com/file/d/1BPDp_JeX3vJ5nKhLc4j44m462esS_Q9H/view?usp=sharing)
+15. Under Destination select Kinesis Firehose delivery stream, then cLick **Create new** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-14.png)
+16. Enter a name and keep it set to **Direct PUT or other sources**, click **Next** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-15.png)
+17. Leave the default settings, click **Next** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-16.png)
+18. Leave it set to **Amazon S3**, select a **bucket**, and enter a prefix such as <code>analytics/</code> to put the results in a subfolder, click **Next** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-17.png)
+19. Leave the default settings, click **Next** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-18.png)
+20. Leave the default settings, click **Create delivery stream**, once it's created you can close the tab to return and the Kinesis Analytics tab 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-19.png)
+21. Select the Firehose delivery stream you just created, click **Save and continue** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-20.png)
