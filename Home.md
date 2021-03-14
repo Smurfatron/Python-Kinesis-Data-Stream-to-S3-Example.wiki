@@ -5,10 +5,10 @@ A Kinesis Data Firehose delivery stream then processes the Data Stream, transfor
 
 ## Setup the Lambda
 1. Create a new Lambda function via the AWS Console:
-![](img/AWS-console-lambda-create.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-lambda-create.png)
 2. In the console's code editor, double-click on **lambda_function.py**.
 3. Replace all the code with the code from [lambda_function.py](lambda_function.py):
-![](img/AWS-console-lambda-copy-code.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-lambda-copy-code.png)
 4. Click **Deploy**
 5. Select Test > Configure Test Event
 6. Enter an Event name ("BasicTest")
@@ -32,21 +32,21 @@ Configure a delivery stream to put call the Lambda and  the records in S3:
 2. Select **Kinesis Data Stream**
 3. Select the data stream set up in the previous step
 4. Click **Next**
-![](img/AWS-console-kinesis-firehose-1.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-1.png)
 5. Under **Transform source records with AWS Lambda** select **Enabled**
 6. Select the Lambda previously created
 7. Click **Next**
-![](img/AWS-console-kinesis-firehose-2.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-2.png)
 8. Destination should be **Amazon S3**
 9. Select the S3 bucket previously created
 10. **Source record S3 backup** should be Disabled for testing
 11. Click **Next**
-![](img/AWS-console-kinesis-firehose-3.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-3.png)
 12. Leave all setting on step 4 at their defaults
 13. Click **Next**
-![](img/AWS-console-kinesis-firehose-4.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-4.png)
 14. Review then click **Create delivery stream**
-![](img/AWS-console-kinesis-firehose-5.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-5.png)
 
 ## Setup the Test App
 <pre>pip install -R requirements.txt</pre>
@@ -63,21 +63,21 @@ Configure a Kinesis Data Analytics application to query the streaming data and p
 1. In the AWS Console > Kinesis > Data Analytics > **Create application**
 2. Enter a name, leave the other options as the defaults
 3. Click **Create application**
-![](img/AWS-console-kinesis-analystic-1.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-1.png)
 4. CLick **Connect streaming data**
-![](img/AWS-console-kinesis-analystic-2.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-2.png)
 5. Click **Discover schema**
-![](img/AWS-console-kinesis-analystic-3.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-3.png)
 6. The status of the discovery process will update as it progresses:
-![](img/AWS-console-kinesis-analystic-4.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-4.png)
 7. When complete it will display a sample set of the data in the schema structure:
-![](img/AWS-console-kinesis-analystic-5.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-5.png)
 8. Click **Save and continue**
 9. Click **Go to SQL editor**
-![](img/AWS-console-kinesis-analystic-6.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-6.png)
    
 10. Click **Yes, start application**
-![](img/AWS-console-kinesis-analystic-7.png)
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-7.png)
 11. Copy and paste the following SQL query (it will extract a simple subset of 
     the streaming data where the user's age is > 21):
    <pre>
@@ -95,11 +95,14 @@ SELECT STREAM "first", "last", "age", "gender", "latitude", "longitude"
 FROM "SOURCE_SQL_STREAM_001"
 WHERE "age" >= 21;
 </pre>
-   ![](img/AWS-console-kinesis-analystic-8.png)
-11. Click **Save and run SQL** ![](img/AWS-console-kinesis-analystic-9.png)
+   ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-8.png)
+11. Click **Save and run SQL** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-9.png)
 12. Results will start to be displayed
-13. Click **Close** ![](img/AWS-console-kinesis-analystic-12.png)
-14. To send the results to S3, click **Connect to a destination** ![](img/AWS-console-kinesis-analystic-13.png)
+13. Click **Close** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-12.png)
+14. To send the results to S3, click **Connect to a destination** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-13.png)
 15. Under Destination select Kinesis Firehose delivery stream, then cLick **Create new** ![](img/AWS-console-kinesis-analystic-14.png)
 16. Enter a name and keep it set to **Direct PUT or other sources**, click **Next** ![](img/AWS-console-kinesis-analystic-15.png)
 17. Leave the default settings, click **Next** ![](img/AWS-console-kinesis-analystic-16.png)
