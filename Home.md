@@ -6,7 +6,8 @@ From that point, there are two pathways demonstrated:
 
 **NOTE: the code in this repo is not necessarily optimized and may not use the best approach but should provide a quick and simple working example.**
 
-## Setup the Lambda
+## Example 1:
+### Setup the Lambda
 1. Create a new Lambda function via the AWS Console:
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-lambda-create.png)
 2. In the console's code editor, double-click on **lambda_function.py**.
@@ -19,17 +20,16 @@ From that point, there are two pathways demonstrated:
 8. Click **Create**
 9. Click **Test** to confirm the Lambda works
 
-## Setup an S3 Bucket
-Create an S3 bucket to recieve the data
+### Setup an S3 Bucket
+Create an S3 bucket to receive the data
 
-## Setup the Kinesis Data Stream
+### Setup the Kinesis Data Stream
 Configure the Kinesis Data Stream via the AWS Console:
 1. Enter a name
 2. Enter a number of shards (1 for testing purposes)
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-data-stream.png?raw=true)
 
-
-## Setup the Kinesis Data Firehose delivery stream
+### Setup the Kinesis Data Firehose delivery stream
 Configure a delivery stream to put call the Lambda and  the records in S3:
 1. Enter a name
 2. Select **Kinesis Data Stream**
@@ -51,7 +51,7 @@ Configure a delivery stream to put call the Lambda and  the records in S3:
 14. Review then click **Create delivery stream**
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-firehose-5.png)
 
-## Setup the Test App
+### Setup the Test App
 <pre>pip install -R requirements.txt</pre>
 In [app.py](app.py) scroll down to the <code>if __name__ == '__main__':</code> block and change the following values before running:
  * <code>stream_name</code> (str) is the name of the Kinesis Data Stream previously created.  The app will check to see if the stream exists on the AWS account.  
@@ -61,8 +61,8 @@ If not, it will try to create the stream prior to getting the randomly generated
 
 Run/Debug app.py
 
-## Optional - Kinesis Data Analytics
-Configure a Kinesis Data Analytics application to query the streaming data and put it in an S3 bucket.
+## Example 2: Kinesis Data Analytics
+Configure a Kinesis Data Analytics application to query the streaming data set up in the previous example and put it in an S3 bucket.
 1. In the AWS Console > Kinesis > Data Analytics > **Create application**
 2. Enter a name, leave the other options as the defaults
 3. Click **Create application**
