@@ -117,3 +117,4 @@ WHERE "age" >= 21;
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-19.png)
 21. Select the Firehose delivery stream you just created, click **Save and continue** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-20.png)
+22. Assuming data is still flowing through the stream, the processed subset should start to show up in the S3 bucket
