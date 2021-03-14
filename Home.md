@@ -118,7 +118,7 @@ WHERE "age" >= 21;
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-17.png)
 19. Leave the default settings, click **Next** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-18.png)
-20. Leave the default settings, click **Create delivery stream**, once it's created you can close the tab to return and the Kinesis Analytics tab 
+20. Review then click **Create delivery stream**, once it's created you can close the tab to return and the Kinesis Analytics tab 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-19.png)
 21. Select the Firehose delivery stream you just created, click **Save and continue** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-20.png)
