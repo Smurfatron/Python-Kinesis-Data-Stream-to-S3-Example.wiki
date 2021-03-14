@@ -59,7 +59,8 @@ In [app.py](app.py) scroll down to the <code>if __name__ == '__main__':</code> b
  * <code>stream_name</code> (str) is the name of the Kinesis Data Stream previously created.  The app will check to see if the stream exists on the AWS account.  
 If not, it will try to create the stream prior to getting the randomly generated user data.
    Example value: <code>'kds-ue1-dev-kinesis-test'</code>
- * <code>count</code> (int) is the number of randomly generated user records it will get from the [Random User API](https://randomuser.me/). Example value: <code>100</code>
+ * <code>count</code> (int) is the number of randomly generated user records it will get from the [Random User API](https://randomuser.me/). Example value: <code>1000</code>
+
 
 Run/Debug app.py
 
