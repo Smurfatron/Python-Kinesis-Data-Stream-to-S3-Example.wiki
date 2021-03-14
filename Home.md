@@ -112,8 +112,8 @@ WHERE "age" >= 21;
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-14.png)
 16. Enter a name and keep it set to **Direct PUT or other sources**, click **Next** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-15.png)
-17. Leave the default settings, click **Next** 
-
+17. Under **Transform source records with AWS Lambda** select **Enabled** then select the Node JS Lambda and click **Next** 
+![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-16.png)
 18. Leave it set to **Amazon S3**, select a **bucket**, and enter a prefix such as <code>analytics/</code> to put the results in a subfolder, click **Next** 
 ![](https://github.com/Smurfatron/Python-Kinesis-Data-Stream-to-S3-Example/blob/main/img/AWS-console-kinesis-analystic-17.png)
 19. Leave the default settings, click **Next** 
